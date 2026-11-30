@@ -1,42 +1,37 @@
-# Oi! Eu sou o Davi 👋
+# Olá! Eu sou o Davi Lopes 👋
+## 🎮 GameDev • 🌐 Entusiasta de Front-End
 
-🎮 **Game Developer** | 💻 **Entusiasta de Front-End**
+### 🕹️ Status atual
+* **Curso:** Ciência da Computação (4º período) — UNINASSAU Maceió
+* **Foco agora:** Protótipos de jogos na **Godot** e sites web com **HTML, CSS e JavaScript**, e um pouco de **React** também!
+* **Ambiente:** Rodando **Linux** e explorando ferramentas open-source
 
-Sou estudante de Ciência da Computação (atualmente no 4º período) focado no desenvolvimento de jogos e no desenvolvimento de Front-End!
+### **🎒 Inventário e ferramentas**
+* **Linguagens:**  
+  ![GDScript](https://img.shields.io/badge/GDScript-1a1b26?style=flat-square&logo=godotengine&logoColor=c0caf5)
+  ![C#](https://img.shields.io/badge/C%23-1a1b26?style=flat-square&logo=csharp&logoColor=c0caf5)
+  ![JavaScript](https://img.shields.io/badge/JavaScript-1a1b26?style=flat-square&logo=javascript&logoColor=c0caf5)
+  ![Python](https://img.shields.io/badge/Python-1a1b26?style=flat-square&logo=python&logoColor=c0caf5)
 
----
+* **Engines:**  
+  ![Godot Engine](https://img.shields.io/badge/Godot%20Engine-1a1b26?style=flat-square&logo=godotengine&logoColor=c0caf5)
+  ![Unity](https://img.shields.io/badge/Unity-1a1b26?style=flat-square&logo=unity&logoColor=c0caf5)
 
-### 🚀 Sobre mim:
-- 🎲 **Desenvolvimento de jogos:** Criando protótipos e jogos 2D/3D com a **Godot Engine** e Unity (GDScript e C#).
-- 🎨 **Front-End Web:** Construindo interfaces web com **HTML5, CSS3 e JavaScript**.
-- 🐧 **Ecossistema:** Entusiasta de **Linux** e ferramentas de código aberto.
+* **Bibliotecas e frameworks:**  
+  ![React](https://img.shields.io/badge/React-1a1b26?style=flat-square&logo=react&logoColor=c0caf5)
+  ![React Native](https://img.shields.io/badge/React%20Native-1a1b26?style=flat-square&logo=react&logoColor=c0caf5)
 
----
+* **Sistema e workflow:**  
+  ![CachyOS](https://img.shields.io/badge/Linux%20(CachyOS)-1a1b26?style=flat-square&logo=linux&logoColor=c0caf5)
+  ![Git](https://img.shields.io/badge/Git-1a1b26?style=flat-square&logo=git&logoColor=c0caf5)
+  ![GitHub](https://img.shields.io/badge/GitHub-1a1b26?style=flat-square&logo=github&logoColor=c0caf5)
+  
+### 🌟 Destaques e portfólio
+* 🎮 **Jogos e protótipos:** confira o que anda saindo do forno no meu [itch.io](https://davilere123.itch.io/)
+* 💼 **Perfil profissional:** dá uma olhada no meu [LinkedIn](https://www.linkedin.com/in/davi-lopes-36b0a7352/)
 
-### 🛠️ Minha Stack:
-
-#### 🎮 GameDev
-![Godot Engine](https://img.shields.io/badge/Godot_Engine-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-101010?style=for-the-badge&logo=unity&logoColor=white)
-
-#### 💻 Front-End & Linguagens
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Linux (Bazzite)](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
----
-
-### 📊 Estatísticas do GitHub:
-
+### 📈 Minha atividade no GitHub
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Davilere123&show_icons=true&theme=dracula&include_all_commits=true" alt="Estatísticas do GitHub" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Davilere123&layout=compact&theme=dracula" alt="Linguagens mais usadas" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Davilere123&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="Stats do Davi" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Davilere123&layout=donut&theme=tokyonight&hide_border=true" height="165" alt="Linguagens mais usadas" />
 </p>
-
----
-
-📫 **Conecte-se comigo:**
-- 🕹️ Confira meus jogos e protótipos no [itch.io](https://davilere123.itch.io/)
-- 💼 Perfil profissional no [LinkedIn](https://www.linkedin.com/in/davi-lopes-36b0a7352/)
